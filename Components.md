@@ -83,9 +83,7 @@ import { useEffect, useRef } from 'react';
 import WalletStatistics from '@ishaan-puniani/wallet-statistics';
 import moment from 'moment';
 
-const PartnerReportBalancePieChart = ({
-  configuration,
-}) => {
+const PartnerReportBalancePieChart = () => {
   const partnerBalancesChartRef = useRef();
 
   const chartOptions = {
@@ -167,3 +165,107 @@ export const PartnerReportBalancePieChart;
 
 # Report Chart - bar/line
 
+![image](https://github.com/ishaan-puniani/wallet-statistics/assets/145637020/102d4a1e-c1e4-4286-906c-a096603d8394)
+
+
+```javascript
+import WalletStatistics from '@ishaan-puniani/wallet-statistics';
+import { useEffect, useRef } from 'react';
+import moment from 'moment';
+
+const lineChartOption: any = {
+  tooltip: {
+    show: true,
+    trigger: 'axis',
+  },
+  legend: {
+    show: false,
+  },
+  xAxis: [
+    {
+      type: 'category',
+      // prettier-ignore
+      data: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
+    },
+  ],
+  yAxis: [
+    {
+      type: 'value',
+    },
+  ],
+  series: [],
+};
+
+const barChartOption: any = {
+  tooltip: {
+    show: true,
+    trigger: 'axis',
+  },
+  legend: {
+    left: true,
+    icon: 'circle',
+  },
+  xAxis: [
+    {
+      type: 'category',
+      // prettier-ignore
+      data: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
+    },
+  ],
+  yAxis: [
+    {
+      type: 'value',
+    },
+  ],
+  series: [],
+};
+
+const PartnerReportChart = () => {
+  const startDate = moment(new Date())
+    .startOf('year')
+    .startOf('month')
+    .format('YYYY-MM-DD');
+
+  const endDate = moment(new Date())
+    .endOf('year')
+    .endOf('month')
+    .format('YYYY-MM-DD');
+
+  const partnerBalancesChartRef = useRef();
+
+  useEffect(
+    () => {
+      if (credentials) {
+        const walletStatisticsInstance =
+          new WalletStatistics();
+        const divElement = partnerBalancesChartRef.current;
+        walletStatisticsInstance.renderReportChart(
+          divElement,
+          {
+            credentials,
+            userId: 'ABC',
+            currency: 'INR',
+            transactionTypes,
+            themeConfig,
+            amountType: 'amount',
+            chartType: 'bar',
+            chartOptions: 'line'
+                ? lineChartOption
+                : barChartOption,
+            startDate,
+            endDate,
+            group: 'monthly',
+            includePrevious: false,
+          },
+        );
+      }
+    },
+    [],
+  );
+
+  return <div ref={partnerBalancesChartRef as any} />;
+};
+
+
+export default PartnerReportChart;
+```
