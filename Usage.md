@@ -68,7 +68,7 @@ const Component= () => {
         amountType: 'amount',
       },
     );
-  }, [startDate, endDate, getIncomeThemeConfig]);
+  }, [config.walletCredentials]);
 
   return (
           <div ref={partnerBalancesChartRef}></div>
