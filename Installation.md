@@ -9,6 +9,8 @@ Please check the latest versions
 
 # Wallet credentials 
 
+you may find your wallet credentials from [wallet-and-promotions](https://wallet-and-promotions.web.app/user) to view service account user
+
 ```javascript
 const walletCredentials = {
   application_id: 'xx--xxx--xxxx',
