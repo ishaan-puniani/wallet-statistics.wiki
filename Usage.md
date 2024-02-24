@@ -6,7 +6,8 @@ After [installation](https://github.com/ishaan-puniani/wallet-statistics/wiki/In
 
 ![image](https://github.com/ishaan-puniani/wallet-statistics/assets/145637020/bfaadc97-bbba-4b8a-9b2e-e374056fb714)
 
-`import WalletStatistics from '@ishaan-puniani/wallet-statistics';
+`
+import WalletStatistics from '@ishaan-puniani/wallet-statistics';
 
 const Component = () => {
 
