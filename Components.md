@@ -291,3 +291,61 @@ const PartnerReportChart = () => {
 
 export default PartnerReportChart;
 ```
+
+# Partner Mini Card
+
+![image](https://github.com/ishaan-puniani/wallet-statistics/assets/145637020/b103b5be-62d9-426f-a8bd-65d7f0dce252)
+
+
+```javascript
+import { useEffect, useRef } from 'react';
+import WalletStatistics from '@ishaan-puniani/wallet-statistics';
+import moment from 'moment';
+
+const PartnerMiniCard= () => {
+  const startDate = moment(new Date())
+    .startOf('month')
+    .format('YYYY-MM-DD');
+
+  const endDate = moment(new Date())
+    .endOf('month')
+    .format('YYYY-MM-DD');
+
+  const partnerBalancesChartRef = useRef();
+
+  useEffect(
+    () => {
+      if (credentials) {
+        const walletStatisticsInstance =
+          new WalletStatistics();
+        const divElement = partnerBalancesChartRef.current;
+        walletStatisticsInstance.renderMiniTransactionTypeCard(
+          divElement,
+          {
+            credentials,
+            cardConfig: { label: "WIN", type: "credit" },
+            userId: 'ABC',
+            currency: 'INR',
+            transactionType: 'WIN',
+            amountType: 'amount',
+            startDate,
+            endDate,
+            group: 'monthly',
+            includePrevious: true,
+          },
+        );
+      }
+    },
+    [credentials],
+  );
+
+  return (
+    <div>
+      <div ref={partnerBalancesChartRef as any} />
+    </div>
+  );
+};
+
+
+export default PartnerMiniCard;
+```
