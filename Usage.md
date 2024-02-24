@@ -62,16 +62,10 @@ const Component= () => {
       divElement,
       {
         credentials: config.walletCredentials,
-        userId: 'DPK',
-        currency: 'INR',
-        transactionTypes: Object.keys(getIncomeThemeConfig),
-        themeConfig: getIncomeThemeConfig,
+        userId: 'ABC',
         chartOptions,
-        startDate: startDate,
-        endDate: endDate,
-        type: 'credit',
-        group: interval,
-        includePrevious: false,
+        currency: 'INR',
+        amountType: 'amount',
       },
     );
   }, [startDate, endDate, getIncomeThemeConfig]);
