@@ -73,3 +73,9 @@ const Component= () => {
 export default Component;
 
 ```
+
+# Report Balance Chart
+
+![image](https://github.com/ishaan-puniani/wallet-statistics/assets/145637020/995dda58-5180-4da3-afbe-69c4aac3ecbd)
+
+
