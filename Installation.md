@@ -1,0 +1,1 @@
+`npm install @ishaan-puniani/wallet-statistics@0.0.122`
