@@ -165,3 +165,5 @@ export const PartnerReportBalancePieChart;
 
 ```
 
+# Report Chart - bar/line
+
