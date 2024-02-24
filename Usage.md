@@ -6,37 +6,37 @@ After [installation](https://github.com/ishaan-puniani/wallet-statistics/wiki/In
 
 ![image](https://github.com/ishaan-puniani/wallet-statistics/assets/145637020/bfaadc97-bbba-4b8a-9b2e-e374056fb714)
 
-`
-import WalletStatistics from '@ishaan-puniani/wallet-statistics';
 
-const Component = () => {
+`import WalletStatistics from '@ishaan-puniani/wallet-statistics';`
 
-    useEffect(() => {
-      const walletStatisticsInstance = new WalletStatistics();
-      const divElement = partnerBalancesChartRef.current;
-      walletStatisticsInstance.renderReportBalanceChart(
-        divElement,
-        {
-          credentials: config.walletCredentials,
-          userId: 'DPK',
-          currency: 'INR',
-          transactionTypes: Object.keys(getIncomeThemeConfig),
-          themeConfig: getIncomeThemeConfig,
-          chartOptions,
-          startDate: startDate,
-          endDate: endDate,
-          type: 'credit',
-          group: interval,
-          includePrevious: false,
-      },
-    );
-  }, [startDate, endDate, getIncomeThemeConfig]);
+`const Component = () => {`
 
-  return (
-    <div>
+    `useEffect(() => {`
+      `const walletStatisticsInstance = new WalletStatistics();`
+      `const divElement = partnerBalancesChartRef.current;`
+      `walletStatisticsInstance.renderReportBalanceChart(`
+        `divElement,`
+        `{`
+          `credentials: config.walletCredentials,`
+          `userId: 'DPK',`
+          `currency: 'INR',`
+          `transactionTypes: Object.keys(getIncomeThemeConfig),`
+          `themeConfig: getIncomeThemeConfig,`
+          `chartOptions,`
+          `startDate: startDate,`
+          `endDate: endDate,`
+          `type: 'credit',`
+          `group: interval,`
+          `includePrevious: false,`
+      `},`
+    `);`
+  `}, [startDate, endDate, getIncomeThemeConfig]);`
 
-    </div>
-  )
-}
-`
+  `return (`
+    `<div>`
+
+    `</div>`
+  `)`
+`}`
+
 
