@@ -167,6 +167,28 @@ export const PartnerReportBalancePieChart;
 
 ![image](https://github.com/ishaan-puniani/wallet-statistics/assets/145637020/102d4a1e-c1e4-4286-906c-a096603d8394)
 
+basic configurations - 
+
+```javascript
+const chartThemeConfig = {
+  WIN: "blue",
+  BET: "red",
+  Balance: "blue",
+};
+
+const transactionType = [
+  {
+    type: "debit",
+    label: "BET",
+    transactionType: "BET",
+  },
+  {
+    type: "credit",
+    label: "WIN",
+    transactionType: "WIN",
+  },
+];
+```
 
 ```javascript
 import WalletStatistics from '@ishaan-puniani/wallet-statistics';
