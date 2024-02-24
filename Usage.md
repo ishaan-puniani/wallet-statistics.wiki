@@ -21,7 +21,7 @@ After [installation](https://github.com/ishaan-puniani/wallet-statistics/wiki/In
      <details><summary><b>See Class</b></summary>
      <p>
 
-    ```jsx harmony
+
     class App extends React.Component {
       render() {
         return (
@@ -31,10 +31,6 @@ After [installation](https://github.com/ishaan-puniani/wallet-statistics/wiki/In
     }
     ```
 
-     </p>
-     </details>
-
-    **Note:** JSX is stricter than HTML
 
 
 
