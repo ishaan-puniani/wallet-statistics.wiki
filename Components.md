@@ -268,7 +268,7 @@ const PartnerReportChart = () => {
             userId: 'ABC',
             currency: 'INR',
             transactionTypes,
-            themeConfig,
+            themeConfig: chartThemeConfig,
             amountType: 'amount',
             chartType: 'bar',
             chartOptions: 'line'
