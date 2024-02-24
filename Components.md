@@ -136,7 +136,7 @@ const PartnerReportBalancePieChart = ({
     .format('YYYY-MM-DD');
 
   useEffect(() => {
-    if (configuration?.partnerId) {
+    if (credentials) {
       const walletStatisticsInstance =
         new WalletStatistics();
       const divElement = partnerBalancesChartRef.current;
