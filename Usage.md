@@ -6,7 +6,7 @@ After [installation](https://github.com/ishaan-puniani/wallet-statistics/wiki/In
 
 ![image](https://github.com/ishaan-puniani/wallet-statistics/assets/145637020/bfaadc97-bbba-4b8a-9b2e-e374056fb714)
 
-[wallet credentials](https://github.com/ishaan-puniani/wallet-statistics/wiki/Installation#wallet-credentials)
+How to get your wallet credentials - [wallet credentials](https://github.com/ishaan-puniani/wallet-statistics/wiki/Installation#wallet-credentials)
 
  ```javascript
 import { useEffect, useRef } from 'react';
