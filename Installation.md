@@ -4,4 +4,4 @@
 
 Please check the latest versions
 
-[latest version link](https://github.com/ishaan-puniani/wallet-statistics/pkgs/npm/wallet-statistics)
+[check here](https://github.com/ishaan-puniani/wallet-statistics/pkgs/npm/wallet-statistics)
