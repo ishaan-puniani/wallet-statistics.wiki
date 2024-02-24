@@ -1,1 +1,1 @@
-** Wallet ** Simulator helps you take a look at the UI components offered by wallet services in isolation from your app's business logic, data, and context. That makes it easy to simulate and try out wallet offerings.
+Wallet Simulator helps you take a look at the UI components offered by wallet services in isolation from your app's business logic, data, and context. That makes it easy to simulate and try out wallet offerings.
