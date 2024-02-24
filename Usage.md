@@ -6,8 +6,7 @@ After [installation](https://github.com/ishaan-puniani/wallet-statistics/wiki/In
 
 ![image](https://github.com/ishaan-puniani/wallet-statistics/assets/145637020/bfaadc97-bbba-4b8a-9b2e-e374056fb714)
 
-`
-import Card from '@mui/material/Card';
+`import Card from '@mui/material/Card';
 import CardContent from '@mui/material/CardContent';
 import { useEffect, useRef } from 'react';
 import useCardStyles from 'src/view/shared/styles/UseCardStyles';
@@ -141,9 +140,8 @@ const Wrapper = styled.div`
   }
 `;
 
-export default MonthlyIncomePieChartSection;
+export default MonthlyIncomePieChartSection;`
 
-`
 
 
 
