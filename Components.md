@@ -171,21 +171,21 @@ basic configurations -
 
 ```javascript
 const chartThemeConfig = {
-  WIN: "blue",
-  BET: "red",
+  Income: "blue",
+  Expense: "red",
   Balance: "blue",
 };
 
 const transactionType = [
   {
     type: "debit",
-    label: "BET",
-    transactionType: "BET",
+    label: "Expense",
+    transactionType: "Expense",
   },
   {
     type: "credit",
-    label: "WIN",
-    transactionType: "WIN",
+    label: "Income",
+    transactionType: "Income",
   },
 ];
 ```
