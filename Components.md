@@ -349,3 +349,5 @@ const PartnerMiniCard= () => {
 
 export default PartnerMiniCard;
 ```
+
+**[⬆ Back to Top](#Partner Balance Chart)**
