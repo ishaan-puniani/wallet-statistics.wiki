@@ -171,9 +171,8 @@ basic configurations -
 
 ```javascript
 const chartThemeConfig = {
-  Income: "blue",
+  Income: "green",
   Expense: "red",
-  Balance: "blue",
 };
 
 const transactionType = [
