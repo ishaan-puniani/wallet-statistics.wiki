@@ -73,6 +73,9 @@ const Component= () => {
 export default Component;
 
 ```
+Component API [Partner Balance Chart](https://github.com/ishaan-puniani/wallet-statistics/wiki/Component-API#partner-balance-chart)
+
+**[⬆ Back to Top](#Partner-Balance-Chart)**
 
 # Report Balance Chart
 
