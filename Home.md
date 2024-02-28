@@ -4,14 +4,15 @@ Welcome to the wallet-statistics wiki!
 
 # Start now 
 
-> [Installation](https://github.com/ishaan-puniani/wallet-statistics/wiki/Installation)
+>
+>> [Installation](https://github.com/ishaan-puniani/wallet-statistics/wiki/Installation)
 
-> [Usage](https://github.com/ishaan-puniani/wallet-statistics/wiki/Usage)
+>> [Usage](https://github.com/ishaan-puniani/wallet-statistics/wiki/Usage)
 
-> [Components](https://github.com/ishaan-puniani/wallet-statistics/wiki/Components)
+>> [Components](https://github.com/ishaan-puniani/wallet-statistics/wiki/Components)
 
-> [Component API](https://github.com/ishaan-puniani/wallet-statistics/wiki/Component-API)
+>> [Component API](https://github.com/ishaan-puniani/wallet-statistics/wiki/Component-API)
 
-> [FAQs](https://github.com/ishaan-puniani/wallet-statistics/wiki/FAQs)
+>> [FAQs](https://github.com/ishaan-puniani/wallet-statistics/wiki/FAQs)
 
 
