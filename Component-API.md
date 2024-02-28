@@ -6,6 +6,11 @@ API reference docs for the Partner Balance Chart component. Learn about the prop
 
 Props of the [Partner Balance Chart](https://github.com/ishaan-puniani/wallet-statistics/wiki/Component-API#props) component are also available.
 
-| Name       | Type    | Default | Description |
-| ---------- | ------- | ------- | ----------- |
-| credentials| object  |   -     | [wallet](https://github.com/ishaan-puniani/wallet-statistics/wiki/Installation#wallet-credentials)|
+| Name           | Type    | Default | Description |
+| -------------- | ------- | ------- | ----------- |
+| credentials    | object  |   -     | [wallet](https://github.com/ishaan-puniani/wallet-statistics/wiki/Installation#wallet-credentials)|
+| UserId         | string  |   -     | tenant id of loged in user |
+| chartOptions   | object  |   -     | [options](https://echarts.apache.org/en/option.html)  |
+| currency       | string  |   -     | e.g., INR, USD, etc  |
+| amountType     | string  |   -     | amount or virtual  |
+
