@@ -77,7 +77,7 @@ Component API [Partner Balance Chart](https://github.com/ishaan-puniani/wallet-s
 
 **[⬆ Back to Top](#Partner-Balance-Chart)**
 
-# Report Balance Chart
+# Partner Balance Report Chart
 
 ![image](https://github.com/ishaan-puniani/wallet-statistics/assets/145637020/995dda58-5180-4da3-afbe-69c4aac3ecbd)
 
@@ -165,6 +165,10 @@ const PartnerReportBalancePieChart = () => {
 export const PartnerReportBalancePieChart;
 
 ```
+
+Component API [Partner Balance Report Chart](https://github.com/ishaan-puniani/wallet-statistics/wiki/Component-API#partner-balance-report-chart)
+
+**[⬆ Back to Top](#Partner-Balance-Chart)**
 
 # Report Chart - bar/line
 
