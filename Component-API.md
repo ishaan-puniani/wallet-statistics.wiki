@@ -120,3 +120,5 @@ Props of the [Partner Report Chart](https://github.com/ishaan-puniani/wallet-sta
 | group             | string  | monthly | expected values - daily, weekly, monthly, quaterly and yearly |
 | includePrevious   | boolean | true    | true or false (need to set true to get previous values)| 
 | amountType        | string  | amount  | amount or virtual  |
+
+**[⬆ Back to Top](#Partner-Balance-Chart)**
