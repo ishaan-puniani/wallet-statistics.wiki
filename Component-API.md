@@ -89,3 +89,34 @@ Props of the [Partner Report Chart](https://github.com/ishaan-puniani/wallet-sta
 | includePrevious   | boolean | false   | true or false | 
 | amountType        | string  | amount  | amount or virtual  |
 
+
+# Partner Mini Transaction Card
+
+API reference docs for the Partner Report Chart component. Learn about the props and other APIs of this exported module.
+
+## Import
+
+```javascript
+import WalletStatistics from '@ishaan-puniani/wallet-statistics';
+
+/* WalletStatistics.renderMiniTransactionTypeCard*/
+
+```
+
+## Props
+
+Props of the [Partner Report Chart](https://github.com/ishaan-puniani/wallet-statistics/wiki/Component-API#props-3) component are also available.
+
+| Name              | Type    | Default | Description |
+| ----------------- | ------- | ------- | ----------- |
+| credentials       | object  |   -     | [wallet](https://github.com/ishaan-puniani/wallet-statistics/wiki/Installation#wallet-credentials)|
+| UserId            | string  |   -     | tenant id of logged in user |
+| currency          | string  |   -     | e.g., INR, USD, etc  |
+| cardConfig        | object  |   -     | e.g., {"label":"Income", "type":"credit"}} | 
+| transactionTypes  | string  |   -     | e.g., Income, Expense, WIN, BET, etc|
+| startDate         | Date    |   -     | YYYY-MM-DD, e.g., 2024-01-01 |
+| endDate           | Date    |   -     | YYYY-MM-DD, e.g., 2024-01-31 |
+| type              | string  | debit   | expected values - debit, credit and amount|
+| group             | string  | monthly | expected values - daily, weekly, monthly, quaterly and yearly |
+| includePrevious   | boolean | true    | true or false (need to set true to get previous values)| 
+| amountType        | string  | amount  | amount or virtual  |
