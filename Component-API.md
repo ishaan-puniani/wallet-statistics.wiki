@@ -2,6 +2,15 @@
 
 API reference docs for the Partner Balance Chart component. Learn about the props and other APIs of this exported module.
 
+## Import
+
+```javascript
+import WalletStatistics from '@ishaan-puniani/wallet-statistics';
+
+/* WalletStatistics.renderReportBalanceChart */
+
+```
+
 ## Props
 
 Props of the [Partner Balance Chart](https://github.com/ishaan-puniani/wallet-statistics/wiki/Component-API#props) component are also available.
