@@ -1,1 +1,1 @@
-[Wallet-Simulator](https://github.com/ishaan-puniani/wallet-statistics/wiki/Wallet-Simulator)
+[Wallet-Simulator](https://ishaan-puniani.github.io/wallet-statistics/?path=/story/example-introduction--page)
