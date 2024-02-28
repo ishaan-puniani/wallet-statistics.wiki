@@ -7,7 +7,7 @@ API reference docs for the Partner Balance Chart component. Learn about the prop
 ```javascript
 import WalletStatistics from '@ishaan-puniani/wallet-statistics';
 
-/* WalletStatistics.renderReportBalanceChart */
+/* WalletStatistics.renderPartnerBalancesChart*/
 
 ```
 
