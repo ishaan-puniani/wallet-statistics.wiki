@@ -55,3 +55,37 @@ Props of the [Partner Balance Report Chart](https://github.com/ishaan-puniani/wa
 | includePrevious   | boolean | false   | true or false | 
 | amountType        | string  | amount  | amount or virtual  |
 
+
+# Partner Report Chart
+
+API reference docs for the Partner Report Chart component. Learn about the props and other APIs of this exported module.
+
+## Import
+
+```javascript
+import WalletStatistics from '@ishaan-puniani/wallet-statistics';
+
+/* WalletStatistics.renderReportChart*/
+
+```
+
+## Props
+
+Props of the [Partner Report Chart](https://github.com/ishaan-puniani/wallet-statistics/wiki/Component-API#props-2) component are also available.
+
+| Name              | Type    | Default | Description |
+| ----------------- | ------- | ------- | ----------- |
+| credentials       | object  |   -     | [wallet](https://github.com/ishaan-puniani/wallet-statistics/wiki/Installation#wallet-credentials)|
+| UserId            | string  |   -     | tenant id of logged in user |
+| chartOptions      | object  |   -     | [options](https://echarts.apache.org/en/option.html)  and e.g, [Partner Balance Chart](https://github.com/ishaan-puniani/wallet-statistics/wiki/Components#report-chart---barline) |
+| chartType         | string  | bar     | bar or line | 
+| currency          | string  |   -     | e.g., INR, USD, etc  |
+| themeConfig       | object  |   -     | e.g, {"Income": "green", "Expense": "red"}  |
+| transactionTypes  | object  |   -     | [{"type": "debit","label": "Expense","transactionType": "Expense"},{"type": "credit","label": "Income","transactionType": "Income"}] |
+| startDate         | Date    |   -     | YYYY-MM-DD, e.g., 2024-01-01 |
+| endDate           | Date    |   -     | YYYY-MM-DD, e.g., 2024-01-31 |
+| type              | string  | debit   | expected values - debit, credit and amount|
+| group             | string  | monthly | expected values - daily, weekly, monthly, quaterly and yearly |
+| includePrevious   | boolean | false   | true or false | 
+| amountType        | string  | amount  | amount or virtual  |
+
