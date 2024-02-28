@@ -10,6 +10,8 @@ Welcome to the wallet-statistics wiki!
 
 > [Components](https://github.com/ishaan-puniani/wallet-statistics/wiki/Components)
 
+> [Component API](https://github.com/ishaan-puniani/wallet-statistics/wiki/Component-API)
 
+> [FAQs](https://github.com/ishaan-puniani/wallet-statistics/wiki/FAQs)
 
 
