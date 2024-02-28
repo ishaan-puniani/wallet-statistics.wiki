@@ -10,7 +10,7 @@ Props of the [Partner Balance Chart](https://github.com/ishaan-puniani/wallet-st
 | -------------- | ------- | ------- | ----------- |
 | credentials    | object  |   -     | [wallet](https://github.com/ishaan-puniani/wallet-statistics/wiki/Installation#wallet-credentials)|
 | UserId         | string  |   -     | tenant id of logged in user |
-| chartOptions   | object  |   -     | [options](https://echarts.apache.org/en/option.html)  |
+| chartOptions   | object  |   -     | [options](https://echarts.apache.org/en/option.html)  and e.g, [Partner Balance Chart](https://github.com/ishaan-puniani/wallet-statistics/wiki/Component-API#props) |
 | currency       | string  |   -     | e.g., INR, USD, etc  |
 | amountType     | string  |   -     | amount or virtual  |
 
