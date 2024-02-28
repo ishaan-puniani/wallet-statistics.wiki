@@ -39,7 +39,7 @@ import WalletStatistics from '@ishaan-puniani/wallet-statistics';
 
 ## Props
 
-Props of the [Partner Balance Chart](https://github.com/ishaan-puniani/wallet-statistics/wiki/Component-API#props) component are also available.
+Props of the [Partner Balance Report Chart](https://github.com/ishaan-puniani/wallet-statistics/wiki/Component-API#props-1) component are also available.
 
 | Name              | Type    | Default | Description |
 | ----------------- | ------- | ------- | ----------- |
