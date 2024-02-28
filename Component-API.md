@@ -19,7 +19,7 @@ Props of the [Partner Balance Chart](https://github.com/ishaan-puniani/wallet-st
 | -------------- | ------- | ------- | ----------- |
 | credentials    | object  |   -     | [wallet](https://github.com/ishaan-puniani/wallet-statistics/wiki/Installation#wallet-credentials)|
 | UserId         | string  |   -     | tenant id of logged in user |
-| chartOptions   | object  |   -     | [options](https://echarts.apache.org/en/option.html)  and e.g, [Partner Balance Chart](https://github.com/ishaan-puniani/wallet-statistics/wiki/Component-API#props) |
+| chartOptions   | object  |   -     | [options](https://echarts.apache.org/en/option.html)  and e.g, [Partner Balance Chart](https://github.com/ishaan-puniani/wallet-statistics/wiki/Components#partner-balance-chart) |
 | currency       | string  |   -     | e.g., INR, USD, etc  |
 | amountType     | string  |   -     | amount or virtual  |
 
@@ -45,7 +45,7 @@ Props of the [Partner Balance Report Chart](https://github.com/ishaan-puniani/wa
 | ----------------- | ------- | ------- | ----------- |
 | credentials       | object  |   -     | [wallet](https://github.com/ishaan-puniani/wallet-statistics/wiki/Installation#wallet-credentials)|
 | UserId            | string  |   -     | tenant id of logged in user |
-| chartOptions      | object  |   -     | [options](https://echarts.apache.org/en/option.html)  and e.g, [Partner Balance Chart](https://github.com/ishaan-puniani/wallet-statistics/wiki/Components#report-balance-chart) |
+| chartOptions      | object  |   -     | [options](https://echarts.apache.org/en/option.html)  and e.g, [Partner Balance Report Chart](https://github.com/ishaan-puniani/wallet-statistics/wiki/Components#partner-balance-report-chart) |
 | currency          | string  |   -     | e.g., INR, USD, etc  |
 | transactionTypes  | Array   |   -     | e.g, ['FOOD', 'PHONE'] |
 | startDate         | Date    |   -     | YYYY-MM-DD, e.g., 2024-01-01 |
