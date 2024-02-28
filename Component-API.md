@@ -83,7 +83,7 @@ Props of the [Partner Report Chart](https://github.com/ishaan-puniani/wallet-sta
 | themeConfig       | object  |   -     | e.g, {"Income": "green", "Expense": "red"}  |
 | transactionTypes  | object  |   -     | [{"type": "debit","label": "Expense","transactionType": "Expense"},{"type": "credit","label": "Income","transactionType": "Income"}] |
 | startDate         | Date    |   -     | YYYY-MM-DD, e.g., 2024-01-01 |
-| endDate           | Date    |   -     | YYYY-MM-DD, e.g., 2024-01-31 |
+| endDate           | Date    |   -     | YYYY-MM-DD, e.g., 2024-12-31 |
 | type              | string  | debit   | expected values - debit, credit and amount|
 | group             | string  | monthly | expected values - daily, weekly, monthly, quaterly and yearly |
 | includePrevious   | boolean | false   | true or false | 
