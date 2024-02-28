@@ -77,7 +77,7 @@ Props of the [Partner Report Chart](https://github.com/ishaan-puniani/wallet-sta
 | ----------------- | ------- | ------- | ----------- |
 | credentials       | object  |   -     | [wallet](https://github.com/ishaan-puniani/wallet-statistics/wiki/Installation#wallet-credentials)|
 | UserId            | string  |   -     | tenant id of logged in user |
-| chartOptions      | object  |   -     | [options](https://echarts.apache.org/en/option.html)  and e.g, [Partner Balance Chart](https://github.com/ishaan-puniani/wallet-statistics/wiki/Components#report-chart---barline) |
+| chartOptions      | object  |   -     | [options](https://echarts.apache.org/en/option.html)  and e.g, [Partner Report Chart](https://github.com/ishaan-puniani/wallet-statistics/wiki/Components#report-chart---barline) |
 | chartType         | string  | bar     | bar or line | 
 | currency          | string  |   -     | e.g., INR, USD, etc  |
 | themeConfig       | object  |   -     | e.g, {"Income": "green", "Expense": "red"}  |
