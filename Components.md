@@ -53,7 +53,7 @@ const Component= () => {
   useEffect(() => {
     const walletStatisticsInstance = new WalletStatistics();
     const divElement = partnerBalancesChartRef.current;
-    walletStatisticsInstance.renderReportBalanceChart(
+    walletStatisticsInstance.renderPartnerBalancesChart(
       divElement,
       {
         credentials: config.walletCredentials,
