@@ -298,6 +298,10 @@ const PartnerReportChart = () => {
 export default PartnerReportChart;
 ```
 
+Component API [Partner Report Chart](https://github.com/ishaan-puniani/wallet-statistics/wiki/Component-API#partner-report-chart)
+
+**[⬆ Back to Top](#Partner-Balance-Chart)**
+
 # Partner Mini Card
 
 ![image](https://github.com/ishaan-puniani/wallet-statistics/assets/145637020/b103b5be-62d9-426f-a8bd-65d7f0dce252)
@@ -355,5 +359,7 @@ const PartnerMiniCard= () => {
 
 export default PartnerMiniCard;
 ```
+
+Component API [Partner Mini Transaction Card](https://github.com/ishaan-puniani/wallet-statistics/wiki/Component-API#partner-mini-transaction-card)
 
 **[⬆ Back to Top](#Partner-Balance-Chart)**
