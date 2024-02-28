@@ -105,7 +105,7 @@ import WalletStatistics from '@ishaan-puniani/wallet-statistics';
 
 ## Props
 
-Props of the [Partner Report Chart](https://github.com/ishaan-puniani/wallet-statistics/wiki/Component-API#props-3) component are also available.
+Props of the [Partner Mini Transaction Card](https://github.com/ishaan-puniani/wallet-statistics/wiki/Component-API#props-3) component are also available.
 
 | Name              | Type    | Default | Description |
 | ----------------- | ------- | ------- | ----------- |
