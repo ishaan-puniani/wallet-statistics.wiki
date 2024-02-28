@@ -1,1 +1,8 @@
 Welcome to the wallet-statistics wiki!
+
+> Wallet Statistics latest version - 0.0.122 [Check Version](https://github.com/ishaan-puniani/wallet-statistics/pkgs/npm/wallet-statistics) and this wiki follows latest version of wwallet statistics  i.e., 0.0.122
+
+
+
+
+
