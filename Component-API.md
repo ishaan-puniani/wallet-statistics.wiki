@@ -92,7 +92,7 @@ Props of the [Partner Report Chart](https://github.com/ishaan-puniani/wallet-sta
 
 # Partner Mini Transaction Card
 
-API reference docs for the Partner Report Chart component. Learn about the props and other APIs of this exported module.
+API reference docs for the Partner Mini Transaction Card component. Learn about the props and other APIs of this exported module.
 
 ## Import
 
