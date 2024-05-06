@@ -8,10 +8,8 @@ Allow Client Context - yes
 Currency - e.g, INR, USD, etc
 Amount Type - amount | virtual
 
-![image](https://github.com/ishaan-puniani/wallet-statistics/assets/145637020/0eb8d7ae-c281-4a99-be90-9d0cc4ea6131)
-
-
 ```
+![image](https://github.com/ishaan-puniani/wallet-statistics/assets/145637020/0eb8d7ae-c281-4a99-be90-9d0cc4ea6131)
 
 # Partner Report Mini Balance Card
 
@@ -24,11 +22,9 @@ Card Config - {"label":"Amount", "type":"debit"}
      (type - debit, credit and amount)
 Amount Type - amount | virtual
 
-![image](https://github.com/ishaan-puniani/wallet-statistics/assets/145637020/08fd58b0-b035-47d3-af0c-318ba92927b2)
-
-
-
 ```
+
+![image](https://github.com/ishaan-puniani/wallet-statistics/assets/145637020/08fd58b0-b035-47d3-af0c-318ba92927b2)
 
 # Partner Report Chart 
 
