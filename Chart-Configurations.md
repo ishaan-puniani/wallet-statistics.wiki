@@ -45,5 +45,14 @@ Amount Type - amount | virtual
 
 ```
 
+# Partner Report Balance Pie Chart 
 
+```javascript
 
+Allow Client Context - yes 
+Currency - e.g, INR, USD, etc
+type - debit | credit | amount
+Transaction Types - ["FOOD","Fashion"]
+Amount Type - amount | virtual
+
+```
