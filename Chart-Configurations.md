@@ -133,4 +133,10 @@ Data Limit - 100
 
 ```
 
+# User Achievement Card 
 
+```javascript
+
+Allow Client Context - yes 
+
+```
