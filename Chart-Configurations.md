@@ -123,3 +123,14 @@ Data Limit - 100
 
 ```
 
+# Simulator Card 
+
+```javascript
+
+Allow Client Context - yes 
+Currency - e.g, INR, USD, etc
+Data Limit - 100
+
+```
+
+
