@@ -51,7 +51,7 @@ Amount Type - amount | virtual
 
 Allow Client Context - yes 
 Currency - e.g, INR, USD, etc
-type - debit | credit | amount
+Type - debit | credit | amount
 Transaction Types - ["FOOD","Fashion"]
 Amount Type - amount | virtual
 
