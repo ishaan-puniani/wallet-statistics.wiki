@@ -95,3 +95,11 @@ Currency - e.g, INR, USD, etc
 Amount Type - amount | virtual
 
 ```
+
+# Partner Hiearchy Card 
+
+```javascript
+Allow Client Context - yes 
+Hierarchy Type - LEVEL_2
+
+```
