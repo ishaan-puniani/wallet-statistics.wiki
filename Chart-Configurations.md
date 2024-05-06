@@ -131,6 +131,8 @@ Currency - e.g, INR, USD, etc
 Data Limit - 100
 
 ```
+![image](https://github.com/ishaan-puniani/wallet-statistics/assets/145637020/7e27dfe2-3048-4e87-beae-2591880e9c55)
+
 
 # Simulator Card 
 
@@ -141,6 +143,8 @@ Currency - e.g, INR, USD, etc
 Data Limit - 100
 
 ```
+![image](https://github.com/ishaan-puniani/wallet-statistics/assets/145637020/c35b1f95-040b-468b-b678-758b4a0e2581)
+
 
 # User Achievement Card 
 
