@@ -57,10 +57,12 @@ Amount Type - amount | virtual
 Allow Client Context - yes 
 Currency - e.g, INR, USD, etc
 Type - debit | credit | amount
-Transaction Types - ["FOOD","Fashion"]
+Transaction Types - ["Expense"]
 Amount Type - amount | virtual
 
 ```
+![image](https://github.com/ishaan-puniani/wallet-statistics/assets/145637020/6c09785c-cf9c-4da4-afa3-de901737fa8a)
+
 
 # Transaction Table Card 
 
