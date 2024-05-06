@@ -1,4 +1,4 @@
-Chart Configurations 
+
 
 # Partner Balance Pie Chart
 
@@ -19,6 +19,19 @@ Currency - e.g, INR, USD, etc
 TransactionType - AMOUNT
 Card Config - {"label":"Amount", "type":"debit"}
      (type - debit, credit and amount)
+Amount Type - amount | virtual
+
+```
+
+# Partner Report Chart 
+
+```javascript
+
+Allow Client Context - yes
+Currency - e.g, INR, USD, etc
+Chart Type - bar | line
+Transaction Types Config - [{"type": "credit","label": "AMOUNT","transactionType": "AMOUNT"}]
+Chart Theme Config - {"AMOUNT": "#87E05D"}
 Amount Type - amount | virtual
 
 ```
