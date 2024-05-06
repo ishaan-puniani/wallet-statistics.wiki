@@ -103,3 +103,13 @@ Allow Client Context - yes
 Hierarchy Type - LEVEL_2
 
 ```
+
+# Partner Hiearchy Chart Card 
+
+```javascript
+
+Allow Client Context - yes 
+Hierarchy Type - LEVEL_2
+
+```
+
