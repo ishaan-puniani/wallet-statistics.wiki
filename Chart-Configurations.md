@@ -56,3 +56,12 @@ Transaction Types - ["FOOD","Fashion"]
 Amount Type - amount | virtual
 
 ```
+
+# Transaction Table Card 
+
+```javascript
+Allow Client Context - yes 
+Currency - e.g, INR, USD, etc
+Data Limit - 100
+
+```
