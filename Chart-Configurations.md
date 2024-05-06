@@ -38,6 +38,8 @@ Chart Theme Config - {"AMOUNT": "#87E05D"}
 Amount Type - amount | virtual
 
 ```
+![image](https://github.com/ishaan-puniani/wallet-statistics/assets/145637020/b5ce3a7a-0786-46d0-b80f-e5c2bc8bcb9f)
+
 
 # Transaction Profile Card
 
@@ -69,6 +71,8 @@ Currency - e.g, INR, USD, etc
 Data Limit - 100
 
 ```
+![image](https://github.com/ishaan-puniani/wallet-statistics/assets/145637020/c9116510-fe8c-4694-82ed-688b6efe855f)
+
 
 # Partner Balance Report Chart Card 
 
@@ -80,6 +84,8 @@ Amount Type - amount | virtual
 Report Key - amounts
 
 ```
+![image](https://github.com/ishaan-puniani/wallet-statistics/assets/145637020/630c09eb-5a42-4190-8a03-b67386f02870)
+
 
 # Partner Achievement Card 
 
