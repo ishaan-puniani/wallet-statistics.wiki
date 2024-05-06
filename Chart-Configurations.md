@@ -77,3 +77,12 @@ Amount Type - amount | virtual
 Report Key - amounts
 
 ```
+
+# Partner Achievemen Card 
+
+```javascript
+
+Allow Client Context - yes 
+
+```
+
