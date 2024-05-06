@@ -86,3 +86,12 @@ Allow Client Context - yes
 
 ```
 
+# Partner Balances Ref Card 
+
+```javascript
+
+Allow Client Context - yes 
+Currency - e.g, INR, USD, etc
+Amount Type - amount | virtual
+
+```
