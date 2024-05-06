@@ -113,3 +113,13 @@ Hierarchy Type - LEVEL_2
 
 ```
 
+# Simulator Achivement Card 
+
+```javascript
+
+Allow Client Context - yes 
+Currency - e.g, INR, USD, etc
+Data Limit - 100
+
+```
+
