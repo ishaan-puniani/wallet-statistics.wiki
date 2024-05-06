@@ -60,8 +60,20 @@ Amount Type - amount | virtual
 # Transaction Table Card 
 
 ```javascript
+
 Allow Client Context - yes 
 Currency - e.g, INR, USD, etc
 Data Limit - 100
+
+```
+
+# Partner Balance Report Chart Card 
+
+```javascript
+
+Allow Client Context - yes 
+Currency - e.g, INR, USD, etc
+Amount Type - amount | virtual
+Report Key - amounts
 
 ```
