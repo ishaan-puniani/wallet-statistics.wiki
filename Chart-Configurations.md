@@ -78,7 +78,7 @@ Report Key - amounts
 
 ```
 
-# Partner Achievemen Card 
+# Partner Achievement Card 
 
 ```javascript
 
